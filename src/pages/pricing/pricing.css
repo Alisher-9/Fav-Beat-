@@ -1,0 +1,369 @@
+.pricing {
+	padding-top: 150px;
+	padding-bottom: 100px;
+}
+
+.pricing .container {
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+}
+
+.pricing .voise_descrpiton {
+	color: var(--gradient_1);
+	margin-bottom: 25px;
+}
+
+.pricing_title {
+	font-size: 75px;
+	font-weight: 400;
+	letter-spacing: 1.1px;
+	color: black;
+	text-align: center;
+}
+
+.pricing_title span {
+	background: linear-gradient(90deg, var(--gradient_1), var(--gradient_2));
+	background-clip: text;
+	color: transparent;
+}
+
+.pricing_text {
+	color: black;
+	text-align: center;
+	font-size: 22px;
+	font-weight: 400;
+	line-height: 32px;
+	margin-block: 15px;
+	margin-inline: 20px;
+}
+
+.pricing_btn_card {
+	background: rgba(216, 214, 214, 0.421);
+	padding: 10px 20px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 99px;
+	gap: 25px;
+	margin-bottom: 50px;
+}
+
+.pricing_btn {
+	background: transparent;
+	padding: 11px 15px;
+	color: black;
+	border: none;
+	border-radius: 20px;
+	font-size: 15px;
+	font-weight: 400;
+	letter-spacing: 1.1px;
+	cursor: pointer;
+	transition: all 0.3s;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 5px;
+}
+
+.pricing_btn.active {
+	background: white;
+	border: 1px solid rgba(0, 0, 0, 0.06);
+	box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.186);
+}
+
+.p_btn2 span {
+	background: linear-gradient(var(--gradient_1), var(--gradient_2));
+	padding: 5px;
+	border-radius: 99px;
+	color: white;
+	font-size: 10px;
+}
+
+.sub-grid {
+	display: flex;
+	justify-content: center;
+	gap: 32px;
+}
+
+.sub-card {
+	background: white;
+	border-radius: 20px;
+	width: 35vw;
+	padding: 40px;
+	border: 1px solid #ddd;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	cursor: pointer;
+	transition: transform 0.3s ease;
+}
+
+.sub-card:hover {
+	transform: translateY(-5px);
+}
+
+.sub-card.highlighted {
+	border: 2px solid #a855f7;
+	background: linear-gradient(135deg, white, #f8f0ff);
+	transform: scale(1.05);
+}
+
+.sub-card.highlighted:hover {
+	transform: scale(1.05) translateY(-5px);
+}
+
+.popular-badge {
+	position: absolute;
+	top: -18px;
+	left: 50%;
+	transform: translateX(-50%);
+	background: linear-gradient(to right, #a855f7, #3b82f6);
+	padding: 6px 16px;
+	border-radius: 999px;
+	color: white;
+	font-size: 13px;
+	display: flex;
+	gap: 6px;
+	align-items: center;
+	box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.sub-card-header h3 {
+	font-size: 26px;
+	font-weight: 700;
+	color: #111;
+}
+
+.sub-card-header p {
+	color: #666;
+	margin: 6px 0 20px;
+	font-size: 14px;
+}
+
+.price-box {
+	display: flex;
+	align-items: baseline;
+	gap: 6px;
+}
+
+.sub-features {
+	display: flex;
+	flex-direction: column;
+}
+
+.price {
+	font-size: 50px;
+	font-weight: 500;
+	color: #111;
+}
+
+.period {
+	color: #666;
+}
+
+.sub-features {
+	list-style: none;
+	margin: 30px 0;
+	padding: 0;
+	flex-grow: 1;
+}
+
+.sub-features li {
+	display: flex;
+	gap: 12px;
+	align-items: flex-start;
+	margin-bottom: 16px;
+}
+
+.check {
+	width: 24px;
+	height: 24px;
+	border-radius: 50%;
+	background: #e5e7eb;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.check-grad {
+	background: linear-gradient(to right, #a855f7, #3b82f6);
+	color: white;
+}
+
+.check-icon {
+	width: 14px;
+	height: 14px;
+	color: #444;
+}
+
+.check-icon.white {
+	color: white;
+}
+
+.sub-btn {
+	width: 100%;
+	padding: 14px 0;
+	border-radius: 50px;
+	font-size: 16px;
+	cursor: pointer;
+	border: none;
+	transition: 0.3s ease;
+	font-weight: 600;
+}
+
+.sub-btn.grad {
+	color: black;
+	border: 2px solid var(--gradient_1);
+}
+
+.sub-btn.dark {
+	background: transparent;
+	border: 2px solid var(--gradient_1);
+	color: black;
+}
+
+.pricing .page_title {
+  color: black;
+  margin-top: 80px;
+  margin-bottom: 50px;
+  font-weight: 400;
+}
+
+.pricing_about-content {
+	border: 1px solid rgba(0, 0, 0, 0.107);
+	border-radius: 10px;
+	box-shadow: 0 0px 30px 10px rgba(0, 0, 0, 0.135);
+}
+
+.pricing_card-title {
+	font-size: 20px;
+	font-weight: 700;
+	padding-block: 5px;
+	overflow: hidden;
+}
+
+.pricing_header {
+	border-radius: 10px;
+	background:#57525c11;
+}
+
+.pricing_about-card {
+  width: 90vw;
+  padding-inline: 10px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.126);
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  padding-block: 20px;
+}
+
+.pricing_about-card:last-child {
+	border-bottom: none;	
+}
+
+.pricing_card{
+	margin: 0 auto;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding-inline: 10px;
+}
+
+.pricing_feature_card {
+  justify-self: start;
+  text-align: left;
+  padding-left: 10px;
+}
+
+.pricing_free_card {
+  justify-self: center;
+  text-align: center;
+}
+
+.pricing_preium_card {
+  justify-self: end;
+  width: 100%;
+  text-align: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pricing_preium_card::before {
+	content: '';
+	position: absolute;
+	width: 100%;
+	height:100%;
+	padding-bottom: 35px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	left: 0;
+	border-radius: 10px;
+	background:#650df317;
+}
+
+.pricing_card-text {
+	font-size: 18px;
+	font-weight: 360;
+}
+
+.quiz_card {
+	border: 1px solid #57525c88;
+	padding: 30px 50px;
+	margin-bottom: 15px;
+	border-radius: 15px;
+	box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.064);
+	cursor: pointer;
+	margin-inline:30px;
+}
+
+.quiz_title {
+	margin-bottom: 10px;
+	font-size: 20px;
+	font-weight: 500;
+}
+
+@media (max-width: 900px) {
+	.sub-grid {
+		flex-direction: column;
+	}
+
+	.sub-card {
+		width: 75vw;
+	}
+}
+
+@media (max-width: 400px) {
+	.check {
+		min-width: 14px;
+		min-height: 14px;
+		font-size: 10px;
+	}
+
+	.check_card {
+		display: flex;
+		align-items: center;
+		justify-content: start;
+		font-size: 13px;
+	}
+
+	.pricing_title {
+		font-size: 60px;
+	}
+}
+
+@media (max-width: 330px) {
+	.check {
+		width: 15px;
+		height: 15px;
+		font-size: 8px;
+	}
+
+	.pricing_title {
+		font-size: 45px;
+	}
+}

@@ -1,0 +1,226 @@
+.signIn {
+    padding-block: 100px;
+    background: linear-gradient(to top left, #0f0f13, rgba(4, 12, 129, 0.08), #0f0f13);
+}
+
+.signIn .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.signIn .logo_link {
+    transform: scale(1.2);
+    margin-bottom: 30px;
+    z-index: 1;
+}
+
+.in_form {
+    width: 500px;
+    padding: 40px 35px;
+    border-radius: 22px;
+    background: rgba(27, 30, 37, 0.436);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55);
+    color: #fff;
+}
+
+.in_title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.in_text {
+    text-align: center;
+    font-size: 14px;
+    color: #b9b9c9;
+    margin-bottom: 30px;
+}
+
+.inP_card {
+    margin-bottom: 18px;
+}
+
+.in_label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #d1d1e0;
+}
+
+.inp_icon_card {
+    position: relative;
+}
+
+.in_inp {
+    width: 100%;
+    height: 46px;
+    padding: 0 44px 0 35px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    outline: none;
+    color: #fff;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.in_inp::placeholder {
+    color: #dededf;
+}
+
+.in_inp:focus {
+    border-color: #8f5bff;
+    box-shadow: 0 0 0 2px rgba(143, 91, 255, 0.25);
+}
+
+.inp_icon_card i {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+    color: #ffffff;
+}
+
+.in_card_quiz {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.in_chek {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    color: #dddde0;
+}
+
+.in_chek input {
+    width: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -3px;
+    height: 20px;
+    accent-color: #5100ff;
+}
+
+.in_card_quiz a {
+    color: #cac4c4;
+    text-decoration: none;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.in_card_quiz a:hover {
+    opacity: 0.8;
+}
+
+.signIn .nav_btn.btn2 {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.nav_btn.btn2:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+    backdrop-filter: blur(1px);
+}
+
+.small_title {
+    position: relative;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+.small_title::before,
+.small_title::after {
+    content: "";
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 50%;
+    width: 30%;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.67);
+}
+
+.small_title::before {
+    left: 0;
+}
+
+.small_title::after {
+    right: 0;
+}
+
+.in_btn {
+    width: 100%;
+    margin-bottom: 22px;
+    display: flex;justify-content: center;
+    align-items: center;
+}
+
+.in_btn:hover {
+    color: #f1f1f1;
+}
+
+.in_link_card {
+    text-align: center;
+    font-size: 14px;
+    color: #b9b9c9;
+}
+
+.in_link_card a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 18px;
+}
+
+.me {
+    font-size: 15px;
+    line-height: 20px;  
+}
+
+.me_link {
+    text-transform: uppercase;
+    border-bottom: 2px solid blue;
+    padding: 2px;
+    color: #8f5bff;
+}
+
+@media (max-width:550px) {
+    .in_form {
+        width: 90vw;
+    }
+
+    .small_title::before,
+    .small_title::after {
+        width: 25%;
+    }
+
+    .in_card_quiz {
+        font-size: 12px;
+    }
+
+    .in_chek label {
+        font-size: 12px;
+    }
+    .in_link_card a {
+        font-size: 15px;
+    }
+}

@@ -1,0 +1,179 @@
+.nav_link,
+.header_animation, 
+.all_title,
+.page_title,
+.v_card, 
+.quiz_card,
+.about_Heffec,
+.contact_inp_card,
+.quick_card {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.7s ease;
+}
+
+.nav_link.show, 
+.header_animation.show, 
+.all_title.show,
+.page_title.show,
+.v_card.show,
+.quiz_card.show,
+.about_Heffec.show,
+.contact_inp_card.show,
+.quick_card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.logo_link, 
+.badge, 
+.right,
+.vlist_card,
+.voise_card,
+.pricing_about-content,
+.contact_title,
+.map_card,
+.in_label {
+    opacity: 0;
+    transform: translateX(-100px);
+    transition: all 1s ease; 
+}
+
+.logo_link.show, 
+.badge.show, 
+.right.show,
+.vlist_card.show,
+.voise_card.show,
+.pricing_about-content.show,
+.contact_title.show,
+.map_card.show, 
+.in_label.show{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.vlist_card {
+    opacity: 0;
+    transform: translateX(100px);
+    transition: all 1s ease; 
+}
+
+.vlist_card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.nav_btn, 
+.header_description, 
+.work_card-text, 
+.title,
+.voise_descrpiton,
+.voise_list-title,
+.contact_label,
+.inp_icon_card {
+    opacity: 0;
+    transform: translateY(-30px);
+    transition: all 1s ease-in;
+}
+
+.nav_btn.show, 
+.header_description.show, 
+.work_card-text.show, 
+.title.show,
+.voise_descrpiton.show,
+.voise_list-title.show,
+.contact_label.show,
+.inp_icon_card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.nav_icon, 
+.artist_card-img,
+.all_text, 
+.contact_inp,
+.in_card_quiz {
+    opacity: 0;
+    transform: translateY(-30px);
+    transition: all 1s ease-in;
+}
+
+.nav_icon.show,
+.artist_card-img.show,
+.all_text.show,
+.contact_inp.show,
+.in_card_quiz.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.header_content, 
+.work_title, 
+.artist_card-type,
+.list-item, 
+.price-box,
+.mission_img,
+.contact_inf_card  {
+    opacity: 0;
+    transition: all 1s ease-out;
+    transform: translateY(-50px);
+}
+
+.header_content.show, 
+.work_title.show,
+.artist_card-type.show, 
+.list-item.show,
+.price-box.show,
+.mission_img.show,
+.contact_inf_card.show {
+    opacity: 1;
+    transform: translateY(0px);
+}
+
+.artist_card,
+.work_card,
+.inf_card {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+.artist_card.show,
+.work_card.show,
+.inf_card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.work_descrption, 
+.card_icon, 
+.artist_card-name, 
+.subtitle,
+.check_card, 
+.testi-card,
+.social_card {
+    opacity: 0;
+    transition: all 1s ease-out;
+    transform: translateY(50px);
+}
+
+.work_descrption.show, 
+.card_icon.show,
+.artist_card-name.show, 
+.subtitle.show,
+.check_card.show, 
+.testi-card.show,
+.social_card.show {
+    opacity: 1;
+    transform: translateY(0px);
+}
+
+.number {
+    opacity: 0;
+    transition:all 1s ease-in;
+}
+
+.number.show {
+    opacity: 1;
+}
+
